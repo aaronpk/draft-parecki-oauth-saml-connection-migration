@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>SAML Connection Migration to OpenID Connect</title>
+    <script>
+      // Any other path under the old repository name goes to the same path under the new one.
+      var oldName = "draft-parecki-oauth-saml-connection-migration";
+      var rest = location.pathname.split("/" + oldName + "/")[1] || "";
+      rest = rest.replace(/draft-parecki-(oauth|openid)-saml-connection-migration/, "draft-openid-ipsie-saml-connection-migration");
+      location.replace("https://drafts.aaronpk.com/draft-openid-ipsie-saml-connection-migration/" + rest + location.search + location.hash);
+    </script>
+  </head>
+  <body>
+    <p>This draft has moved to <a href="https://drafts.aaronpk.com/draft-openid-ipsie-saml-connection-migration/">https://drafts.aaronpk.com/draft-openid-ipsie-saml-connection-migration/</a>.</p>
+  </body>
+</html>
